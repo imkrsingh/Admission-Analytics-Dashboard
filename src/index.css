@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3b82f6; /* blue-500 */
+  --color-primary-dark: #2563eb; /* blue-600 */
+  --color-secondary: #f3f4f6; /* gray-100 */
+  --color-orange: #f97316; /* orange-500 */
+  --color-red: #ef4444; /* red-500 */
+  --color-bg: #f8fafc; /* slate-50 */
+  --color-card: #ffffff;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-bg)] text-slate-800 m-0 p-0 font-sans;
+  }
+}
