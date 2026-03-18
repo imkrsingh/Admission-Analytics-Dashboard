@@ -108,7 +108,7 @@ export default function AdmissionDashboard() {
           <button 
             onClick={loadData} 
             disabled={loading}
-            className="flex items-center gap-2 px-4 py-2 bg-white border border-slate-200 shadow-sm rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors disabled:opacity-50"
+            className="flex items-center gap-2 px-4 py-2 bg-white border border-slate-200 shadow-sm rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors disabled:opacity-50 cursor-pointer"
           >
             <RefreshCw size={16} className={loading ? "animate-spin" : ""} />
             {loading ? "Refreshing..." : "Refresh Data"}
@@ -188,14 +188,16 @@ export default function AdmissionDashboard() {
                   type="date" 
                   value={fromDate}
                   onChange={(e) => setFromDate(e.target.value)}
-                  className="bg-transparent text-sm text-slate-600 outline-none w-[110px]"
+                  onClick={(e) => e.target.showPicker && e.target.showPicker()}
+                  className="bg-transparent text-sm text-slate-600 outline-none w-[110px] cursor-pointer"
                 />
                 <span className="text-slate-300">-</span>
                 <input 
                   type="date" 
                   value={toDate}
                   onChange={(e) => setToDate(e.target.value)}
-                  className="bg-transparent text-sm text-slate-600 outline-none w-[110px]"
+                  onClick={(e) => e.target.showPicker && e.target.showPicker()}
+                  className="bg-transparent text-sm text-slate-600 outline-none w-[110px] cursor-pointer"
                 />
               </div>
             </div>
